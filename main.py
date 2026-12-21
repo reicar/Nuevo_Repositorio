@@ -4,5 +4,5 @@ def test_login(user, password):
     else:
         print("Fail")
 
-test_login("admin", "1234")
+test_login("admin", "12345")
 test_login("user", "0000")
